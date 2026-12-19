@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BookAll — Анкета читателя</title>
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="mobile-frame">
+
+    <header>
+      <a class="brand" href="index.html">
+        <img src="assets/logo.png" alt="Логотип BookAll">
+        <span>BookAll</span>
+      </a>
+
+      <nav class="main-nav">
+        <a href="index.html">Главная</a>
+        <a class="active" href="form.html">Анкета</a>
+        <a href="profile.html">Профиль</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="form-card">
+        <h1 style="font-size: 20px; margin-bottom: 6px;">Анкета читателя</h1>
+        <p class="form-intro">
+          Заполните данные о своих читательских предпочтениях. На основе анкеты сервис подберёт книги и сохранит ваш профиль.
+        </p>
+
+        <form action="profile.html" method="get">
+
+          <div class="field">
+            <label for="nickname">Имя или никнейм</label>
+            <input id="nickname" name="nickname" type="text" placeholder="Например, Странник или BookLover" required>
+          </div>
+
+          <div class="field">
+            <label for="email">Email для уведомлений</label>
+            <input id="email" name="email" type="email" placeholder="reader@example.com" required>
+          </div>
+
+          <div class="field">
+            <label for="password">Пароль от аккаунта</label>
+            <input id="password" name="password" type="password" placeholder="Минимум 8 символов" minlength="8" required>
+          </div>
+
+          <div class="field">
+            <label for="age">Ваш возраст</label>
+            <input id="age" name="age" type="number" min="10" max="110" placeholder="Например, 18" required>
+          </div>
+
+          <div class="field">
+            <label for="books-count">Сколько книг прочитали за последний год?</label>
+            <input id="books-count" name="books_count" type="number" min="0" max="1000" placeholder="Например, 7">
+            <span class="hint">Укажите примерное число для расчёта темпа чтения</span>
+          </div>
+
+          <div class="field">
+            <label for="birthday">Дата рождения</label>
+            <input id="birthday" name="birthday" type="date" placeholder="Например, 16.09.2007" required>
+          </div>
+
+          <div class="field">
+            <label for="favorite-book">Любимая книга или автор</label>
+            <input id="favorite-book" name="favorite_book" type="text" placeholder="Например, «Мастер и Маргарита»">
+          </div>
+
+          <div class="field">
+            <label for="genre">Основной любимый жанр</label>
+            <select id="genre" name="genre">
+              <option value="fantasy">Фэнтези</option>
+              <option value="scifi">Фантастика и антиутопия</option>
+              <option value="classic">Классическая литература</option>
+              <option value="detective">Детективы и триллеры</option>
+              <option value="ranobe">Ранобэ / манга</option>
+              <option value="nonfiction">Нон-фикшн и саморазвитие</option>
+            </select>
+          </div>
+
+          <fieldset>
+            <legend>Удобный формат чтения</legend>
+
+            <label class="option-row">
+              <input type="radio" name="format" value="paper" checked>
+              Бумажные книги
+            </label>
+
+            <label class="option-row">
+              <input type="radio" name="format" value="ebook">
+              Электронные книги / веб-читалка
+            </label>
+
+            <label class="option-row">
+              <input type="radio" name="format" value="audio">
+              Аудиокниги
+            </label>
+          </fieldset>
+
+          <div class="field">
+            <label for="frequency">Как часто вы читаете?</label>
+            <select id="frequency" name="frequency">
+              <option value="daily">Каждый день</option>
+              <option value="weekly">Несколько раз в неделю</option>
+              <option value="monthly">Пару раз в месяц</option>
+              <option value="rare">Редко, по настроению</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="about">Немного о себе и ваших книжных вкусах</label>
+            <textarea id="about" name="about" placeholder="Любимые сюжеты, герои или что ищете в книгах..."></textarea>
+          </div>
+
+          <div class="checkbox-block">
+            <label class="option-row" style="margin:0;">
+              <input type="checkbox" name="consent" required>
+              Согласен на обработку персональных данных и получение рекомендаций
+            </label>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn" type="submit">Сохранить анкету</button>
+            <button class="btn outline" type="reset">Очистить</button>
+          </div>
+
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="assets/logo.png" alt="Логотип BookAll">
+          <span>BookAll</span>
+        </div>
+
+        <nav class="footer-nav">
+          <a href="index.html">Главная</a>
+          <a href="form.html">Анкета</a>
+          <a href="profile.html">Профиль</a>
+        </nav>
+      </div>
+      <p class="footer-contacts">Поддержка: support@bookall.example • © 2026 BookAll</p>
+    </footer>
+
+  </div>
+</body>
+</html>
