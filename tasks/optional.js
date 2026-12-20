@@ -8,7 +8,13 @@
 */
 
 export const factorial = (n) => {
-
+    if (n < 0) {
+        return NaN;
+    } else if (n === 0 || n === 1) {
+        return 1;
+    } else {
+        return factorial(n-1) * n;
+    }
 }
 
 /*
@@ -22,7 +28,15 @@ export const factorial = (n) => {
 */
 
 export const fibonacci = (index) => {
-
+    if (index < 0) {
+        return -1;
+    } else if (index === 0) {
+        return 0;
+    } else if (index === 1) {
+        return 1;
+    } else {
+        return fibonacci(index - 2) + fibonacci(index - 1);
+    }
 }
 
 /*
@@ -33,7 +47,7 @@ export const fibonacci = (index) => {
 */
 
 export const isFalsy = (value) => {
-    
+    return !Boolean(value);
 }
 
 /*
@@ -46,7 +60,10 @@ export const isFalsy = (value) => {
 */
 
 export const palindrome = (str) => {
-
+    let reversedStr = str.split("").reverse().join("");
+    if (reversedStr === str) {
+        return true;
+    } else return false;
 }
 
 /*
@@ -65,8 +82,20 @@ export const palindrome = (str) => {
 */
 
 export const keepRepeated = (str) => {
+    const counts = new Map();
+    for (const ch of str) {
+        const key = ch.toLowerCase();
+        counts.set(key, (counts.get(key) || 0) + 1);
+    }
+    let result = "";
+    for (const ch of str) {
+        if (counts.get(ch.toLowerCase()) > 1) {
+            result += ch;
+        }
+    }
+    return result;
+};
 
-}
 
 /*
     task-optional-05
@@ -84,6 +113,14 @@ export const keepRepeated = (str) => {
 */
 
 export const uniqueChars = (str) => {
-
-}
+    const seen = new Set();
+    let result = "";
+    for (const char of str) {
+        if (!seen.has(char.toLowerCase())) {
+            seen.add(char.toLowerCase());
+            result += char;
+        }
+    }
+    return result;
+};
 
