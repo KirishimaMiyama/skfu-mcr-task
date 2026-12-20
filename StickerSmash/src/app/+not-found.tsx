@@ -6,7 +6,7 @@ export default function NotFoundScreen() {
     <>
     <Stack.Screen options={{ title: "Упс! Не найдено :("}}/>
     <View style={styles.container}>
-        <Link href="/(tabs)/index" style={styles.button}>Вернуться на домашнюю страницу</Link>
+        <Link href="/" style={styles.button}>Вернуться на домашнюю страницу</Link>
     </View>
     </>
   );
