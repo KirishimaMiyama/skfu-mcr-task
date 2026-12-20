@@ -1,9 +1,10 @@
 import { Text, View, StyleSheet } from "react-native";
-
+import { Link } from "expo-router";
 export default function Index() {
   return (
     <View style={styles.container}>
-      <Text style={styles.text}>Главный экран</Text>
+      <Text style={styles.text}>Главная</Text>
+      <Link href="/about" style={styles.button}>Перейти на страницу "О нас"</Link>
     </View>
   );
 }
@@ -16,6 +17,11 @@ const styles = StyleSheet.create({
     justifyContent: "center",
   },
   text: {
+    color: "#fff",
+  },
+  button: {
+    fontSize: 20,
+    textDecorationLine: "underline",
     color: "#fff",
   }
 });
